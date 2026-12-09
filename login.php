@@ -38,31 +38,32 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 include 'includes/header.php';
 ?>
 
-<main>
-    <section class="auth-section">
-        <p class="eyebrow">WELCOME BACK</p>
-        <h2>Sign In to Portfolio</h2>
-        <p>Please log in to view Trudy Gill's CIT233 Graphic Design Portfolio and commission portal.</p>
+<main class="auth-wrapper">
+  <div class="auth-card">
+    <!-- <span class="auth-eyebrow">WELCOME BACK</span> -->
+    <h1 class="auth-title">Sign In</h1>
+    <p class="auth-subtitle">Access the graphic design portfolio and commission portal.</p>
 
-        <?php if ($error): ?>
-            <div class="alert alert-error"><?= htmlspecialchars($error) ?></div>
-        <?php endif; ?>
+    <!-- Keep your existing PHP error message echo here if you have one -->
 
-        <form method="POST" action="login.php" class="styled-form" id="login-form" novalidate>
-            <div class="form-group">
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" required placeholder="you@example.com">
-            </div>
+    <form method="POST" action="login.php" class="auth-form">
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
 
-            <div class="form-group">
-                <label for="password">Password</label>
-                <input type="password" id="password" name="password" required>
-            </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="••••••••" required>
+      </div>
 
-            <button type="submit" class="button">Sign In</button>
-            <p class="form-switch">Don't have an account yet? <a href="register.php">Create one here</a>.</p>
-        </form>
-    </section>
+      <button type="submit" class="auth-btn">Sign In</button>
+    </form>
+
+    <p class="auth-footer">
+      Don't have an account yet? <a href="register.php">Create one here.</a>
+    </p>
+  </div>
 </main>
 
 <?php include 'includes/footer.php'; ?>

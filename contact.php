@@ -25,44 +25,49 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 include 'includes/header.php';
 ?>
 
-<main>
-    <section class="auth-section" style="max-width:640px;">
-        <p class="eyebrow">05 / GET IN TOUCH</p>
-        <h2>Contact &amp; Inquiries</h2>
-        <p>Have a question about a Photoshop/Illustrator technique or want to collaborate on a project? Send a message below.</p>
+<main class="gallery-main">
+  <section class="contact-section">
+    <div class="gallery-header">
+      <span class="section-eyebrow">05 / GET IN TOUCH</span>
+      <h1 class="gallery-title">Contact &amp; Inquiries</h1>
+      <p class="gallery-subtitle">
+        Have a question about a Photoshop or Illustrator technique, or want to collaborate on a project? Send a message below.
+      </p>
+    </div>
 
-        <?php if ($success): ?>
-            <div class="alert alert-success"><?= htmlspecialchars($success) ?></div>
-        <?php endif; ?>
+    <div class="contact-container">
+      <!-- Keep your existing PHP success/error alert echoes here -->
 
-        <?php if ($error): ?>
-            <div class="alert alert-error"><?= htmlspecialchars($error) ?></div>
-        <?php endif; ?>
-
-        <form method="POST" action="contact.php" class="styled-form" novalidate>
+      <div class="form-panel">
+        <form method="POST" action="contact.php" class="styled-form">
+          <div class="form-row-2">
             <div class="form-group">
-                <label for="name">Your Name</label>
-                <input type="text" id="name" name="name" required value="<?= htmlspecialchars($_SESSION['username'] ?? '') ?>">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" required
+                     value="<?= htmlspecialchars($_SESSION['username'] ?? '') ?>">
             </div>
 
             <div class="form-group">
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" required placeholder="you@example.com">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
             </div>
+          </div>
 
-            <div class="form-group">
-                <label for="subject">Subject</label>
-                <input type="text" id="subject" name="subject" required placeholder="e.g. Portfolio Feedback or Collaboration">
-            </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="e.g. Portfolio Feedback or Collaboration" required>
+          </div>
 
-            <div class="form-group">
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
-            </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
 
-            <button type="submit" class="button">Send Message</button>
+          <button type="submit" class="btn-primary">Send Message</button>
         </form>
-    </section>
+      </div>
+    </div>
+  </section>
 </main>
 
 <?php include 'includes/footer.php'; ?>

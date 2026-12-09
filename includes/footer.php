@@ -1,12 +1,29 @@
-<footer>
-        <p>GRAPHIC DESIGN PORTFOLIO</p>
-        <p>Trudy Gill | Introduction to Computer Graphic Tools (CIT233)</p>
-        <p>
-            <a href="https://www.behance.net" target="_blank" rel="noopener noreferrer">Behance ↗</a> &nbsp;|&nbsp;
-            <a href="#">Back to Top ↑</a>
-        </p>
-        <p>&copy; 2026 Trudy Gill. All Rights Reserved.</p>
-    </footer>
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="footer-logo">TRUDY GILL</span>
+        <p class="footer-tagline">Visual Identity, Digital Illustration &amp; Editorial Design</p>
+      </div>
+
+      <div class="footer-actions">
+        <a href="https://instagram.com/goldenmorningstudios" target="_blank" rel="noopener" class="footer-link">
+          Instagram<span aria-hidden="true">↗</span>
+        </a>
+        <a href="commissions.php" class="footer-link">Commissions</a>
+        <a href="contact.php" class="footer-link">Contact</a>
+        <a href="#" class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+          Back to Top <span aria-hidden="true">↑</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <?php echo date('Y'); ?> Trudy Gill. All Rights Reserved.</span>
+      <span class="footer-note">Selected Graphic Design Works</span>
+    </div>
+  </div>
+</footer>
 
     <!-- LIGHTBOX WITH PREV/NEXT & CAPTION -->
     <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image Preview">

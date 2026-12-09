@@ -20,7 +20,6 @@ include 'includes/header.php';
                 <button type="button" class="filter-btn" data-filter="logos">Logos &amp; Icons</button>
                 <button type="button" class="filter-btn" data-filter="3d">3D &amp; Gradients</button>
             </div>
-            <input type="search" id="project-search" class="search-input" placeholder="Search Illustrator projects..." aria-label="Search Illustrator projects">
         </div>
 
         <div class="project-gallery">
