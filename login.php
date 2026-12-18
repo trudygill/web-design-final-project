@@ -1,11 +1,20 @@
 <?php
+ob_start();
 session_start();
-require_once 'includes/db.php';
+require 'includes/db.php';
+
+function redirectTo($url) {
+    if (!headers_sent()) {
+        header("Location: " . $url);
+    }
+    echo "<script>window.location.href = '" . htmlspecialchars($url, ENT_QUOTES) . "';</script>";
+    echo '<noscript><meta http-equiv="refresh" content="0;url=' . htmlspecialchars($url, ENT_QUOTES) . '"></noscript>';
+    exit();
+}
 
 // If already logged in, send straight to portfolio home
 if (isset($_SESSION['user_id'])) {
-    header("Location: index.php");
-    exit();
+    redirectTo('index.php');
 }
 
 $error = '';
@@ -22,13 +31,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $user = $stmt->fetch();
 
         if ($user && password_verify($password, $user['password_hash'])) {
-            // Regenerate session ID to prevent session fixation
             session_regenerate_id(true);
             $_SESSION['user_id'] = $user['id'];
             $_SESSION['username'] = $user['username'];
 
-            header("Location: index.php");
-            exit();
+            redirectTo('index.php');
         } else {
             $error = "Invalid email or password.";
         }
@@ -37,6 +44,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 include 'includes/header.php';
 ?>
+
 
 <main class="auth-wrapper">
   <div class="auth-card">

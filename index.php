@@ -1,4 +1,3 @@
-<?php require_once 'includes/auth_check.php'; ?>
 <?php include 'includes/header.php'; ?>
 
 <main class="home-main">
@@ -12,7 +11,7 @@
         Creating custom brand identities, poster compositions, and vector artwork tailored for print and digital spaces.
       </p>
       <div class="hero-actions">
-      <a href="#work" class="btn-primary">Index of Works &darr;</a>
+      <a href="#disciplines" class="btn-primary">Index of Works &darr;</a>
       <a href="commissions.php" class="btn-secondary">Commission Inquiry &nearr;</a>
     </div>
     </div>
@@ -83,28 +82,29 @@
   </div>
 </section>
 
-<section class="closing-section">
-  <div class="editorial-row">
-    <div class="row-label">
-      <span class="eyebrow">03 / Inquiries</span>
+<section class="editorial-section">
+  <span class="section-eyebrow">03 / INQUIRIES</span>
+  <h2 class="section-headline">Have a poster, branding, or illustration project in mind?</h2>
+
+  <div class="spec-table">
+    <div class="spec-row">
+      <div class="spec-label">SERVICES</div>
+      <div class="spec-value">Bespoke Illustrations, Poster Commissions &amp; Visual Branding</div>
     </div>
-    <div class="row-content closing-flex">
-      <p class="closing-text editorial-heading">Have a poster, branding, or illustration project in mind?</p>
-      <!-- <a href="commissions.php" class="editorial-link">Start a commission &rarr;</a> -->
+
+    <div class="spec-row">
+      <div class="spec-label">PROCESS</div>
+      <div class="spec-value">Submit a project brief with your scope, budget, and target deadline</div>
+    </div>
+
+    <div class="spec-row">
+      <div class="spec-label">ACTION</div>
+      <div class="spec-value">
+        <a href="commissions.php" class="btn-primary">START A COMMISSION &rarr;</a>
+      </div>
     </div>
   </div>
 </section>
-
-  <!-- 4. Commission CTA Banner -->
-  <section class="cta-banner">
-    <div class="cta-inner">
-      <div>
-        <!-- <h2>Have a custom project in mind?</h2> -->
-        <p>Available for bespoke illustrations, poster commissions, and visual branding inquiries.</p>
-      </div>
-      <a href="commissions.php" class="btn-primary">Start a Commission</a>
-    </div>
-  </section>
 
 </main>
 
