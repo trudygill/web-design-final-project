@@ -1,4 +1,3 @@
-<?php require_once 'includes/auth_check.php'; ?>
 <?php include 'includes/header.php'; ?>
 
 <main class="home-main">
@@ -6,15 +5,15 @@
   <!-- 1. Studio Hero -->
   <section class="hero-section">
     <div class="hero-content">
-      <span class="hero-eyebrow">TRUDY GILL &mdash; GRAPHIC DESIGN STUDIO</span>
+      <!-- <span class="hero-eyebrow">TRUDY GILL &mdash; GRAPHIC DESIGN STUDIO</span> -->
       <h1 class="hero-title">Visual storytelling through editorial design &amp; digital illustration.</h1>
-      <p class="hero-subtitle">
+      <p class="hero-subtitle editorial-copy">
         Creating custom brand identities, poster compositions, and vector artwork tailored for print and digital spaces.
       </p>
       <div class="hero-actions">
-        <a href="#disciplines" class="btn-primary">Explore Selected Works</a>
-        <a href="commissions.php" class="btn-secondary">Request a Commission</a>
-      </div>
+      <a href="#disciplines" class="btn-primary">Index of Works &darr;</a>
+      <a href="commissions.php" class="btn-secondary">Commission Inquiry &nearr;</a>
+    </div>
     </div>
   </section>
 
@@ -22,7 +21,7 @@
   <section id="disciplines" class="disciplines-section">
     <div class="section-header">
       <span class="section-eyebrow">CURATED ARCHIVE</span>
-      <h2 class="section-title">Explore by Discipline</h2>
+      <h2 class="section-title editorial-heading">Explore by Discipline</h2>
     </div>
 
     <div class="discipline-grid">
@@ -55,35 +54,57 @@
   </section>
 
   <!-- 3. Compact About Strip -->
-  <section class="about-strip">
-    <div class="about-inner">
-      <div class="about-text">
-        <span class="section-eyebrow">ABOUT THE DESIGNER</span>
-        <h2>Thoughtful craft meets clean visual hierarchy.</h2>
-        <p>
-          I focus on balancing expressive illustration with structured layout design—combining Adobe Photoshop's tonal depth with Illustrator's vector precision to build memorable visual pieces.
-        </p>
-      </div>
-      <div class="about-skills">
-        <div class="skill-pill">Adobe Photoshop</div>
-        <div class="skill-pill">Adobe Illustrator</div>
-        <div class="skill-pill">Brand Identity</div>
-        <div class="skill-pill">Editorial Layout</div>
-        <div class="skill-pill">Digital Illustration</div>
+ <section class="about-section" id="about">
+  <div class="editorial-row">
+    <div class="row-label">
+      <span class="eyebrow">02 / About</span>
+    </div>
+    <div class="row-content">
+      <h2 class="editorial-heading">Graphic design &amp; digital illustration coursework and commissions.</h2>
+      <!-- <p class="editorial-copy">
+        I’m Trudy Gill. This archive brings together my Adobe Photoshop composites, Illustrator vector studies, and client commission work—focused on typography, poster layout, and clean visual storytelling.
+      </p> -->
+      <div class="spec-table">
+        <div class="spec-row">
+          <span class="spec-key">Tools</span>
+          <span class="spec-val">Adobe Photoshop, Adobe Illustrator</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-key">Focus</span>
+          <span class="spec-val">Editorial Layout, Brand Identity, Vector Illustration, Poster Art</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-key">Availability</span>
+          <span class="spec-val">Open for custom commissions &amp; collaborations</span>
+        </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- 4. Commission CTA Banner -->
-  <section class="cta-banner">
-    <div class="cta-inner">
-      <div>
-        <h2>Have a custom project in mind?</h2>
-        <p>Available for bespoke illustrations, poster commissions, and visual branding inquiries.</p>
-      </div>
-      <a href="commissions.php" class="btn-primary">Start a Commission</a>
+<section class="editorial-section">
+  <span class="section-eyebrow">03 / INQUIRIES</span>
+  <h2 class="section-headline">Have a poster, branding, or illustration project in mind?</h2>
+
+  <div class="spec-table">
+    <div class="spec-row">
+      <div class="spec-label">SERVICES</div>
+      <div class="spec-value">Bespoke Illustrations, Poster Commissions &amp; Visual Branding</div>
     </div>
-  </section>
+
+    <div class="spec-row">
+      <div class="spec-label">PROCESS</div>
+      <div class="spec-value">Submit a project brief with your scope, budget, and target deadline</div>
+    </div>
+
+    <div class="spec-row">
+      <div class="spec-label">ACTION</div>
+      <div class="spec-value">
+        <a href="commissions.php" class="btn-primary">START A COMMISSION &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 </main>
 
